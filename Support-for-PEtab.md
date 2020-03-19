@@ -109,5 +109,8 @@ To verify the support of PEtab by different modeling tools, a [test suite](https
 
 The following benchmark models can currently be loaded within dMod:
 * Boehm_JProteomeRes2014
+* Fujita_SciSignal2010
+* Elowitz_Nature2000
+* Zheng_PNAS2012
 
 
