@@ -77,11 +77,11 @@ Idx       Inner <- Outer
 
 ```
 
-In addition, observation and prediction functions as well as the **objective function** are generated during the import and provided for further use.
+In addition, observation (*g*) and prediction functions (*x*) as well as the **objective function** (obj) are generated during the import and provided for further use. The parameter vector can be accessed by pouter. Parameter transformations are stored in *trafoL* and data can be accessed via *mydata*.
 
 ## Parameter optimization
 
-Published parameter values are provided in *pouter*. However, you might want to fit your model again in dMod. The default fitting function performs a **multistart optimization** with the number of fits defined in *nrfits*.
+Published parameter values are provided in *pouter*. However, you might want to fit your model again in dMod. The default fitting function performs a **multistart optimization** with the number of fits defined in *nrfits*. *pouter* also contains information on parameter bounds and scale.
 
 ```r
 
