@@ -1,10 +1,16 @@
 ## PEtab
 
-[PEtab](https://github.com/PEtab-dev/PEtab/) is a data format thought for the straight forward exchange of models between tools with regard to parameter estimation. It covers SBML models along with their data, observable, parameter and condition specifications. dMod supports the import of PEtab files and provides some basic functions for visualization and further testing. 
+[PEtab](https://github.com/PEtab-dev/PEtab/) is a data format thought for the straight forward exchange of models between tools with regard to parameter estimation. It covers SBML models along with their data, observables, parameters and condition specifications. dMod supports the import of PEtab files and provides some basic functions for visualization and further testing. 
 
 ## Installation
 
-The usage of PEtab2dMod requires libSBML. The libSBML R source package can be downloaded as tar.gz file provided by [SBML](https://sourceforge.net/projects/sbml/files/libsbml/5.18.0/stable/R%20interface/) and installed as R package. PEtab2Mod is delivered along with the current version of dMod?! 
+Usage of the PEtab import requires libSBML. The libSBML R source package can be downloaded as tar.gz file provided by [SBML](https://sourceforge.net/projects/sbml/files/libsbml/5.18.0/stable/R%20interface/) and installed as R package. 
+
+```r
+
+install.packages("~/Downloads/libSBML_5.18.0.tar.gz", repos = NULL, type = "source")
+
+```
 
 ## Loading a model
 
@@ -12,8 +18,7 @@ In order to use PEtab2dMod and import a model, data, observable, condition and p
 
 As a first step, we have to load dMod, which includes all necessary PEtab2dMod functions as well as a collection of Benchmark models.  
 
-
-```{r, message=FALSE}
+```r
 
 library(dMod)
 library(PEtab2dmod) # hopefully not necessary anymore
