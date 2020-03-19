@@ -1,6 +1,6 @@
 ## PEtab
 
-[PEtab](https://github.com/PEtab-dev/PEtab/) is a data format thought for the straight forward exchange of models between tools with regard to parameter estimation. It covers SBML models along with their data, observable, parameter and condition specifications. **PEtab2dMod** is a tool to import such PEtab files in dMod. Basic functions are provided for import, visualization and further processing. 
+[PEtab](https://github.com/PEtab-dev/PEtab/) is a data format thought for the straight forward exchange of models between tools with regard to parameter estimation. It covers SBML models along with their data, observable, parameter and condition specifications. dMod supports the import of PEtab files and provides some basic functions for visualization and further testing. 
 
 ## Installation
 
