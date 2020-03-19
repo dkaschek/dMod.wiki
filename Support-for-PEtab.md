@@ -99,7 +99,7 @@ A default plotting function can be used to visualize data,fits and model states.
 plotPEtabSBML(pouter1 = bestfit, name%in%names(observables))
 
 ```
-![observables](https://user-images.githubusercontent.com/18700932/77108768-1bbd1e80-6a23-11ea-9c40-6ed2f7cb4153.png)
+![observables](https://user-images.githubusercontent.com/18700932/77108983-75bde400-6a23-11ea-93eb-34626a393b7b.png)
 
 ## Feature Tests
 
