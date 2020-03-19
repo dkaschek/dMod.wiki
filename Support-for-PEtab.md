@@ -22,7 +22,7 @@ In the following we illustrate the import and usage of PEtab models with a model
 [benchmark collection](https://github.com/Benchmarking-Initiative/Benchmark-Models-PEtab). We use the STAT5 activation model 
 [Boehm_JProteomeRes2014](https://pubs.acs.org/doi/abs/10.1021/pr5006923) that is also provided with dMod in /BenchmarkModels/?.
 
-A PEtab model consits of the subsequent files, which have to meet the [requirements](https://github.com/PEtab-dev/PEtab/blob/master/doc/documentation_data_format.md) 
+A PEtab model consits of the subsequent files, exemplarily shown for Boehm_JProteomeRes2014 here, which have to meet the [requirements](https://github.com/PEtab-dev/PEtab/blob/master/doc/documentation_data_format.md) 
 specified by PEtab.
 
 ```r
@@ -35,7 +35,7 @@ specified by PEtab.
 
 ```
 
-As a first step, we load dMod that includes all necessary functionalities and import the model. 
+As a first step, we load dMod, which includes all necessary functionalities, and import the model. 
 
 ```r
 
@@ -77,11 +77,11 @@ Idx       Inner <- Outer
 
 ```
 
-In addition, observation and prediction functions as well as the objective function are generated during the import and provided for further use.
+In addition, observation and prediction functions as well as the **objective function** are generated during the import and provided for further use.
 
 ## Parameter optimization
 
-Published parameter values are provided in *pouter*. However, you might want to fit your model again in dMod. The default fitting function performs a multistart optimization with the number of fits defined in *nrfits*.
+Published parameter values are provided in *pouter*. However, you might want to fit your model again in dMod. The default fitting function performs a **multistart optimization** with the number of fits defined in *nrfits*.
 
 ```r
 
@@ -92,16 +92,18 @@ bestfit <- as.parvec(myframe, 1)
 
 ## Model visualization
 
+A default plotting function can be used to visualize data,fits and model states.
+
 ```r
 
-plotPEtabSBML(pouter1 = pouter, name%in%names(observables))
+plotPEtabSBML(pouter1 = bestfit, name%in%names(observables))
 
 ```
-![](README_files/figure-html/prediction-1.png)<!-- -->
+![observables](https://user-images.githubusercontent.com/18700932/77108768-1bbd1e80-6a23-11ea-9c40-6ed2f7cb4153.png)
 
 ## Feature Tests
 
-To verify the support of PEtab by different modeling tools, a [test suite](https://github.com/PEtab-dev/petab_test_suite) of minimal example models was designed. It can be found in /TestModels/?. The function testPEtabSBML() is used to perform the tests, checking for the agreement of likelihood, chi2 and model simulations.
+To verify the support of PEtab by different modeling tools, a [test suite](https://github.com/PEtab-dev/petab_test_suite) of minimal example models was designed. It can be found in /TestModels/?. The function **testPEtabSBML()** is used to perform the tests, checking for the agreement of likelihood, chi2 and model simulations.
 
 
 
