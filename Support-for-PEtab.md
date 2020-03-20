@@ -20,7 +20,7 @@ install.packages("~/Downloads/libSBML_5.18.0.tar.gz", repos = NULL, type = "sour
 
 In the following we illustrate the import and usage of PEtab models with a model example from the 
 [benchmark collection](https://github.com/Benchmarking-Initiative/Benchmark-Models-PEtab). We use the STAT5 activation model 
-[Boehm_JProteomeRes2014](https://pubs.acs.org/doi/abs/10.1021/pr5006923) that is also provided with dMod in /BenchmarkModels/?.
+[Boehm_JProteomeRes2014](https://pubs.acs.org/doi/abs/10.1021/pr5006923) that is also provided with dMod in /BenchmarkModels/.
 
 A PEtab model consits of the subsequent files, exemplarily shown for Boehm_JProteomeRes2014 here, which have to meet the [requirements](https://github.com/PEtab-dev/PEtab/blob/master/doc/documentation_data_format.md) 
 specified by PEtab.
@@ -103,7 +103,7 @@ plotPEtabSBML(pouter1 = bestfit, name%in%names(observables))
 
 ## Feature Tests
 
-To verify the support of PEtab by different modeling tools, a [test suite](https://github.com/PEtab-dev/petab_test_suite) of minimal example models was designed. It can be found in /TestModels/. The function **testPEtabSBML()** can be used to perform the tests, checking for the agreement of likelihood, chi2 and model simulations.
+To verify the support of PEtab by different modeling tools, a [test suite](https://github.com/PEtab-dev/petab_test_suite) of minimal example models was designed. It can be found in /BenchmarkModels/FeatureTests/. The function **testPEtabSBML()** can be used to perform the tests, checking for the agreement of likelihood, chi2 and model simulations.
 
 ## Benchmark Model Support
 
