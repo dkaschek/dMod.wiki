@@ -103,7 +103,7 @@ plotPEtabSBML(pouter1 = bestfit, name%in%names(observables))
 
 ## Feature Tests
 
-To verify the support of PEtab by different modeling tools, a [test suite](https://github.com/PEtab-dev/petab_test_suite) of minimal example models was designed. It can be found in `/BenchmarkModels/FeatureTests/`. The function **testPEtabSBML()** can be used to perform the tests, checking for the agreement of likelihood, chi2 and model simulations.
+To verify the support of PEtab by different modeling tools, a [test suite](https://github.com/PEtab-dev/petab_test_suite) of minimal example models was designed. It can be found in `/TestCases/`. The function **testPEtabSBML()** can be used to perform the tests, checking for the agreement of likelihood, chi2 and model simulations.
 
 ## Benchmark Model Support
 
