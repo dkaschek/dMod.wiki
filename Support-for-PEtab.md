@@ -16,6 +16,10 @@ install.packages("~/Downloads/libSBML_5.18.0.tar.gz", repos = NULL, type = "sour
 
 ```
 
+Alternatively Linux users can get the libSBML package via `devtools::install_url("https://sourceforge.net/projects/sbml/files/libsbml/5.18.0/stable/R%20interface/libSBML_5.18.0.tar.gz")`
+
+Installation guide for Windows will soon be added.
+
 ## Model import
 
 In the following we illustrate the import and usage of PEtab models with a model example from the 
