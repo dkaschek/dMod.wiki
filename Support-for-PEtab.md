@@ -44,7 +44,7 @@ As a first step, we load dMod, which includes all necessary functionalities, and
 ```r
 
 library(dMod)
-importPEtabSBML(modelname = "Boehm_JProteomeRes2014", path2model = "../BenchmarkModels/") 
+importPEtabSBML(modelname = "Boehm_JProteomeRes2014", path2model = "BenchmarkModels/") 
 
 ```
 
